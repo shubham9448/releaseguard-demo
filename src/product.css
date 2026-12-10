@@ -1,0 +1,24 @@
+/* ReleaseGuard demonstration only */
+/* Related GitHub issue: #5 */
+
+.product-container {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.product-image {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 768px) {
+    .product-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .product-price {
+        margin-top: 12px;
+    }
+}
